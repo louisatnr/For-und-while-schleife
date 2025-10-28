@@ -1,0 +1,67 @@
+
+<!-- saved from url=(0099)https://moodle.leo-statz-berufskolleg.de/pluginfile.php/561666/mod_resource/content/0/Aufgabe1.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>JavaScript Übungen</title>
+</head>
+<body>
+
+<script>
+function fSchleife(){ 
+var i = 0;
+var vausgabe = "";
+
+
+			
+while (i < 3 ) {
+vausgabe = vausgabe + "Hallo zusammen!" + "<br>"
+    i++;
+
+}
+document.getElementById("idausgabe").innerHTML = vausgabe;
+}
+
+function fSchleife2(){ 
+var i = 10;
+var vausgabe2 = "";
+
+
+			
+while (i > 0 ) {
+vausgabe2 = vausgabe2 + i + "<br>";
+    i--;
+
+}
+document.getElementById("idausgabe2").innerHTML = vausgabe2;
+}
+
+function fSchleife3(){ 
+var i = 0;
+var vausgabe3 = 0;
+
+
+			
+while (i < 11) {
+vausgabe3 = vausgabe3 + i;
+    i++;
+
+}
+document.getElementById("idausgabe3").innerHTML = vausgabe3;
+}
+
+
+
+
+</script>
+
+   
+<button onclick="fSchleife();">Text while Schleife</button>
+<div id="idausgabe"></div>
+<button onclick="fSchleife2();">Zählen while Schleife </button>
+<div id="idausgabe2"></div>
+<button onclick="fSchleife3();">Addieren while Schleife </button>
+<div id="idausgabe3"></div>
+
+
+
+</body></html>
